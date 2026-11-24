@@ -596,8 +596,8 @@
             "nome": "Milan",
             "logo": "images/milan.png"
           },
-          "golCasa": null,
-          "golTrasferta": null
+          "golCasa": 1,
+          "golTrasferta": 4
         },
         {
           "casa": {
@@ -608,8 +608,8 @@
             "nome": "Atalanta",
             "logo": "images/atalanta.png"
           },
-          "golCasa": null,
-          "golTrasferta": null
+          "golCasa": 7,
+          "golTrasferta": 4
         },
         {
           "casa": {
@@ -620,8 +620,8 @@
             "nome": "Como",
             "logo": "images/como.png"
           },
-          "golCasa": null,
-          "golTrasferta": null
+          "golCasa": 5,
+          "golTrasferta": 2
         },
         {
           "casa": {
@@ -632,8 +632,8 @@
             "nome": "Bologna",
             "logo": "images/bologna.png"
           },
-          "golCasa": null,
-          "golTrasferta": null
+          "golCasa": 3,
+          "golTrasferta": 2
         }
       ]
     },
