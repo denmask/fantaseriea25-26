@@ -68,9 +68,9 @@
       }
     },
     {
-      "nome": "Daniel Zanin N.EW",
+      "nome": "Valentina Pozzi",
       "fascia": 3,
-      "foto": "images/daniel_zanin.jpg",
+      "foto": "images/valentina_pozzi.jpg",
       "vincoli": {
         "squadreAmmesse": ["Juventus", "Napoli"]
       }
