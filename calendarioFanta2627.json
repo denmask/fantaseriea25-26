@@ -649,8 +649,8 @@
             "nome": "Bologna",
             "logo": "images/bologna.png"
           },
-          "golCasa": null,
-          "golTrasferta": null
+          "golCasa": 0,
+          "golTrasferta": 0
         },
         {
           "casa": {
@@ -661,8 +661,8 @@
             "nome": "Napoli",
             "logo": "images/napoli.png"
           },
-          "golCasa": null,
-          "golTrasferta": null
+          "golCasa": 1,
+          "golTrasferta": 0
         },
         {
           "casa": {
@@ -673,8 +673,8 @@
             "nome": "Juventus",
             "logo": "images/juventus.png"
           },
-          "golCasa": null,
-          "golTrasferta": null
+          "golCasa": 5,
+          "golTrasferta": 0
         },
         {
           "casa": {
@@ -685,8 +685,8 @@
             "nome": "Inter",
             "logo": "images/inter.png"
           },
-          "golCasa": null,
-          "golTrasferta": null
+          "golCasa": 3,
+          "golTrasferta": 5
         }
       ]
     },
