@@ -43,17 +43,17 @@
       }
     },
     {
-      "nome": "Denis Mascherin",
+      "nome": "Kevin Sandri",
       "fascia": 2,
-      "foto": "images/denis_mascherin.jpg",
+      "foto": "images/kevin_sandri.jpg",
       "vincoli": {
         "squadreAmmesse": ["Como", "Frosinone"]
       }
     },
     {
-      "nome": "Kevin Sandri",
+      "nome": "Denis Mascherin",
       "fascia": 2,
-      "foto": "images/kevin_sandri.jpg",
+      "foto": "images/denis_mascherin.jpg",
       "vincoli": {
         "squadreAmmesse": ["Como", "Frosinone"]
       }
@@ -64,7 +64,7 @@
       "fascia": 3,
       "foto": "images/aidan_conti.jpg",
       "vincoli": {
-        "squadreAmmesse": ["Juventus", "Napoli"]
+        "squadreAmmesse": ["Juventus", "Bologna"]
       }
     },
     {
@@ -72,43 +72,43 @@
       "fascia": 3,
       "foto": "images/valentina_pozzi.jpg",
       "vincoli": {
-        "squadreAmmesse": ["Juventus", "Napoli"]
+        "squadreAmmesse": ["Juventus", "Bologna"]
       }
     }
   ],
 
   "classificaSerieA": [
-    { "pos": 1,  "nome": "Lazio",   "punti": 35, "logo": "images/lazio.png" },
+    { "pos": 1,  "nome": "Lazio",   "punti": 36, "logo": "images/lazio.png" },
     { "pos": 2,  "nome": "Roma",    "punti": 33, "logo": "images/roma.png" },
-    { "pos": 3,  "nome": "Inter",   "punti": 32, "logo": "images/inter.png" },
-    { "pos": 4,  "nome": "Milan",  "punti": 30, "logo": "images/milan.png" },
+    { "pos": 3,  "nome": "Inter",   "punti": 33, "logo": "images/inter.png" },
+    { "pos": 4,  "nome": "Milan",  "punti": 33, "logo": "images/milan.png" },
     { "pos": 5,  "nome": "Como", "punti": 29, "logo": "images/como.png" },
-    { "pos": 6,  "nome": "Frosinone",  "punti": 23, "logo": "images/frosinone.png" },
-    { "pos": 7,  "nome": "Juventus",  "punti": 21, "logo": "images/juventus.png" },
-    { "pos": 8,  "nome": "Napoli",   "punti": 19, "logo": "images/napoli.png" },
-    { "pos": 9,  "nome": "Bologna",   "punti": 19, "logo": "images/bologna.png" },
-    { "pos": 10, "nome": "Atalanta",  "punti": 18, "logo": "images/atalanta.png" },
-    { "pos": 11, "nome": "Genoa",  "punti": 16, "logo": "images/genoa.png" },
+    { "pos": 6,  "nome": "Frosinone",  "punti": 24, "logo": "images/frosinone.png" },
+    { "pos": 7,  "nome": "Juventus",  "punti": 24, "logo": "images/juventus.png" },
+    { "pos": 8,  "nome": "Bologna",   "punti": 22, "logo": "images/bologna.png" },
+    { "pos": 9,  "nome": "Napoli",   "punti": 19, "logo": "images/napoli.png" },
+    { "pos": 10, "nome": "Atalanta",  "punti": 19, "logo": "images/atalanta.png" },
+    { "pos": 11, "nome": "Genoa",  "punti": 17, "logo": "images/genoa.png" },
     { "pos": 12, "nome": "Cagliari",  "punti": 16, "logo": "images/cagliari.png" },
-    { "pos": 13, "nome": "Torino",     "punti": 14, "logo": "images/torino.png" },
-    { "pos": 14, "nome": "Monza",      "punti": 10, "logo": "images/monza.png" },
-    { "pos": 15, "nome": "Lecce",     "punti": 10, "logo": "images/lecce.png" },
-    { "pos": 16, "nome": "Fiorentina",      "punti": 9, "logo": "images/fiorentina.png" },
-    { "pos": 17, "nome": "Udinese",       "punti": 9, "logo": "images/udinese.png" },
+    { "pos": 13, "nome": "Torino",     "punti": 15, "logo": "images/torino.png" },
+    { "pos": 14, "nome": "Monza",      "punti": 13, "logo": "images/monza.png" },
+    { "pos": 15, "nome": "Lecce",     "punti": 13, "logo": "images/lecce.png" },
+    { "pos": 16, "nome": "Fiorentina",      "punti": 12, "logo": "images/fiorentina.png" },
+    { "pos": 17, "nome": "Venezia",       "punti": 10, "logo": "images/venezia.png" },
     { "pos": 18, "nome": "Sassuolo",   "punti": 9, "logo": "images/sassuolo.png" },
-    { "pos": 19, "nome": "Parma",    "punti": 8, "logo": "images/parma.png" },
-    { "pos": 20, "nome": "Venezia",    "punti": 7, "logo": "images/venezia.png" }
+    { "pos": 19, "nome": "Udinese",    "punti": 9, "logo": "images/udinese.png" },
+    { "pos": 20, "nome": "Parma",    "punti": 8, "logo": "images/parma.png" }
   ],
 
   "classificaFantacalcio": [
     { "pos": 1, "nome": "Juventus",     "punti": 27, "logo": "images/juventus.png" },
-    { "pos": 2, "nome": "Roma",    "punti": 25, "logo": "images/roma.png" },
-    { "pos": 3, "nome": "Milan",  "punti": 24, "logo": "images/milan.png" },
-    { "pos": 4, "nome": "Inter", "punti": 24, "logo": "images/inter.png" },
-    { "pos": 5, "nome": "Napoli",     "punti": 17, "logo": "images/napoli.png" },
-    { "pos": 6, "nome": "Como",  "punti": 13, "logo": "images/como.png" },
-    { "pos": 7, "nome": "Atalanta",  "punti": 13, "logo": "images/atalanta.png" },
-    { "pos": 8, "nome": "Bologna",   "punti": 6, "logo": "images/bologna.png" }
+    { "pos": 2, "nome": "Inter",    "punti": 27, "logo": "images/inter.png" },
+    { "pos": 3, "nome": "Roma",  "punti": 25, "logo": "images/roma.png" },
+    { "pos": 4, "nome": "Milan", "punti": 24, "logo": "images/milan.png" },
+    { "pos": 5, "nome": "Napoli",     "punti": 20, "logo": "images/napoli.png" },
+    { "pos": 6, "nome": "Atalanta",  "punti": 16, "logo": "images/atalanta.png" },
+    { "pos": 7, "nome": "Como",  "punti": 13, "logo": "images/como.png" },
+    { "pos": 8, "nome": "Bologna",   "punti": 9, "logo": "images/bologna.png" }
   ],
 
   "palmares": {

@@ -702,8 +702,8 @@
             "nome": "Napoli",
             "logo": "images/napoli.png"
           },
-          "golCasa": null,
-          "golTrasferta": null
+          "golCasa": 3,
+          "golTrasferta": 4
         },
         {
           "casa": {
@@ -714,8 +714,8 @@
             "nome": "Roma",
             "logo": "images/roma.png"
           },
-          "golCasa": null,
-          "golTrasferta": null
+          "golCasa": 1,
+          "golTrasferta": 0
         },
         {
           "casa": {
@@ -726,8 +726,8 @@
             "nome": "Atalanta",
             "logo": "images/atalanta.png"
           },
-          "golCasa": null,
-          "golTrasferta": null
+          "golCasa": 1,
+          "golTrasferta": 3
         },
         {
           "casa": {
@@ -738,8 +738,8 @@
             "nome": "Inter",
             "logo": "images/inter.png"
           },
-          "golCasa": null,
-          "golTrasferta": null
+          "golCasa": 0,
+          "golTrasferta": 3
         }
       ]
     },
